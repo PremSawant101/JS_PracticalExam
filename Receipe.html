@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recipe App</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.7.0/fonts/remixicon.css" rel="stylesheet" />
+</head>
+
+<body>
+    <header>
+        <h1>Recipe book</h1>
+        <div id="serach-div">
+            <i class="ri-search-line"></i>
+            <input type="text" id="searchBox" placeholder="Search Recipe...">
+        </div>
+
+        <select id="sort">
+            <option value="">Sort By</option>
+            <option value="az">A → Z</option>
+            <option value="za">Z → A</option>
+            <option value="veg">Veg Only</option>
+            <option value="nonveg">Non-Veg Only</option>
+        </select>
+    </header>
+
+    <div class="divider">
+        <div class="form-box">
+            <form id="form">
+                <input type="text" id="name" placeholder="Recipe Name" required>
+                <input type="text" id="ingredient" placeholder="Ingredients" required>
+                <input type="text" id="image" placeholder="Image URL" required>
+
+                <select id="type" required>
+                    <option value="">Select Type</option>
+                    <option value="Veg">Veg</option>
+                    <option value="Non-Veg">Non-Veg</option>
+                </select>
+
+                <button id="add">Add Recipe</button>
+            </form>
+        </div>
+        <div id="container"></div>
+
+    </div>
+    <script src="script.js"></script>
+
+</body>
+
+</html>
